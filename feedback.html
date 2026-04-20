@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Leave feedback for The Velvet Whisk">
+    <title>Feedback | The Velvet Whisk</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bakery-nav">
+        <a href="index.html" class="brand-logo">The Velvet <span class="brand-highlight">Whisk</span></a>
+        
+        <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-item-link">Home</a></li>
+            <li><a href="menu.html" class="nav-item-link">Menu</a></li>
+            <li><a href="about.html" class="nav-item-link">About Us</a></li>
+            <li><a href="contact.html" class="nav-item-link">Contact</a></li>
+            <li><a href="feedback.html" class="nav-item-link">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1 class="page-title">We Value Your Thoughts</h1>
+        <p class="page-subtitle">Help us improve our delightful treats and service.</p>
+    </header>
+
+    <!-- Feedback Form Area -->
+    <section class="feedback-box">
+        <div class="form-container">
+            <form id="feedback-form">
+                <div class="input-group">
+                    <label class="input-label" for="customer-name">Your Full Name</label>
+                    <input type="text" id="customer-name" class="form-input" placeholder="e.g. Tracell Sankoloba" required>
+                </div>
+                
+                <div class="input-group">
+                    <label class="input-label" for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" class="form-input" placeholder="e.g. tracell@gmail.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">Rate Your Experience</label>
+                    <div class="star-rating">
+                        <input type="radio" id="star5" name="rating" value="5" />
+                        <label for="star5" title="5 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star4" name="rating" value="4" />
+                        <label for="star4" title="4 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star3" name="rating" value="3" />
+                        <label for="star3" title="3 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star2" name="rating" value="2" />
+                        <label for="star2" title="2 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star1" name="rating" value="1" />
+                        <label for="star1" title="1 star"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label class="input-label" for="customer-message">Your Comments</label>
+                    <textarea id="customer-message" class="form-textarea" placeholder="Tell us about your favorite treat..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%;">Submit Feedback</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bakery-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>The Velvet Whisk</h3>
+                <p>Baking memories, one delicious treat at a time. Proudly made in Gaborone.</p>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p>Email: Bida25-348@thuto.bac.ac.bw</p>
+                <p>Phone: 78554890</p>
+                <p>Address: P O Box 13, Gaborone</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Velvet Whisk Bakery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
